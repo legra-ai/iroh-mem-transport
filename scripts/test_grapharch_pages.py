@@ -25,7 +25,7 @@ class GraphArchPagesTests(unittest.TestCase):
         self.assertIsNotNone(match, f"Missing {name} job")
         return match.group(1)
 
-    def test_calls_the_pinned_shared_publisher_with_deployment_enabled(self):
+    def test_calls_the_latest_shared_publisher_with_deployment_enabled(self):
         documentation = self.job("documentation")
         self.assertRegex(documentation, SHARED_REFERENCE)
         self.assertRegex(documentation, r"(?m)^    with:\n      deploy: true$")
