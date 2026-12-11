@@ -1274,7 +1274,7 @@ dependencies = [
 
 [[package]]
 name = "iroh-mem-transport"
-version = "0.1.9"
+version = "0.1.10"
 dependencies = [
  "iroh",
  "iroh-base",
