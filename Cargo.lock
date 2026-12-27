@@ -425,7 +425,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c54e03a951783e8b327515db3f2a2fd0e3bed362a96b066f341ce66ed49b4ead"
 dependencies = [
  "data-encoding",
- "syn 2.0.119",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -2280,9 +2280,9 @@ dependencies = [
 
 [[package]]
 name = "rhusky"
-version = "2.0.22"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7bdf4fbada061d54de5164375c15a85834eb9b4d47d56de1c5ec3eebde67aea7"
+checksum = "7d98a7cae4fafc6ab960a20611a1d9272318ca9385df31a32654974616ee8516"
 dependencies = [
  "async-fs-io",
  "tokio",
